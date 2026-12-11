@@ -2,7 +2,7 @@
 
 本文档系统梳理了地平线 RDK X5（Ubuntu 22.04.5 aarch64）板载的核心运行时、Python 库、BPU 专有加速库、ROS 2 及系统外设环境版本，用于在新板卡部署或环境复现时精准对齐。
 
-> 📄 **完整 pip 冻结清单**：见同级目录下的 [`requirements_rdk_x5.txt`](requirements_rdk_x5.txt)（包含全部 276 个已安装 Python 包精确版本）。
+> 📄 **完整 pip 冻结清单**：见工作区 `03_嵌入式与硬件/boards/rdk-x5/requirements_rdk_x5.txt`（本镜像副本不带该文件；包含全部 276 个已安装 Python 包精确版本）。
 
 ---
 
