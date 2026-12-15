@@ -54,3 +54,34 @@ desktop.ini
 # Python 编译缓存（散落的 .pyc，__pycache__/ 之外也可能存在）
 *.pyc
 *.pyo
+
+# ---- 凭据与私钥（严禁入库 · 2026-12-15 安全自查添加）----
+# SSH 私钥
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+id_ecdsa
+id_ecdsa.*
+id_dsa
+id_dsa.*
+*.ppk
+# 证书与密钥容器
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+# 环境变量与明文配置
+.env
+.env.*
+!.env.example
+secrets.json
+secrets.yaml
+secrets.yml
+credentials.json
+# 令牌与其他凭据文件
+*.token
+.netrc
+.git-credentials
